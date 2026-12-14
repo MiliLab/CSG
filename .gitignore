@@ -13,6 +13,9 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 
+# Local maintenance notes
+RELEASE_CHECKLIST.md
+
 # Training outputs, logs, and checkpoints
 outputs/
 logs/

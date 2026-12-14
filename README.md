@@ -1,6 +1,6 @@
 <div align="center">
 
-# Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation
+# [AAAI 27] Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-b31b1b.svg)](#citation)
 [![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg)](#news)
@@ -27,14 +27,9 @@
 
 ---
 
-## News & Release Status
+## News
 
-- **[2026.12]** Our paper **CSG** has been accepted to **AAAI 2027**!
-- **Release checklist:**
-  - [ ] Core training & evaluation code (`src/`, `scripts/`, `tests/`)
-  - [ ] Synthetic multimodal annotation generation pipeline (`annotation_generation/`)
-  - [ ] Pretrained checkpoints (domain-adapted MAE encoder, RAE decoder, segmentation head, Channel Gate, sparse DDT)
-  - [ ] arXiv extended version (main paper + supplementary material)
+- **[2026.12]** Our paper **CSG** has been accepted to **AAAI 2027**! Code and pretrained checkpoints are being organized and will be released here soon.
 
 ---
 
